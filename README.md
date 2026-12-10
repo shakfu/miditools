@@ -11,9 +11,9 @@ This project has three submodules:
 
 (2) and (3) depend on (1) and only have a projucer-based buildsystem, which is not so nice if you are building on a raspberrypi via an ssh connection.
 
-Given that JUCE has added a cmake based build capability, all this project does is add a `CMakeLists.txt` file to each of (2) and (3) and then builds them with cmake.
+Given that JUCE has added a cmake based build capability, this project defines cmake targets for (2) and (3) in `cmake/` and builds them from the submodule sources.
 
-(2) and (3) vendor a patched JUCE. `make` applies the same patches to (1) before configuring; see `SendMIDI/Patches/README.md`. This leaves (1) with local modifications.
+(2) and (3) vendor a patched JUCE. CMake extracts a copy of (1) into `build/juce-src` and applies the same patches there; see `SendMIDI/Patches/README.md`. The submodules stay unmodified.
 
 A Makefile frontend is provided to keep things as simple as possible.
 

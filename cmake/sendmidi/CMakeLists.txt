@@ -1,6 +1,6 @@
-cmake_minimum_required(VERSION 3.15)
-
 project(SENDMIDI VERSION 1.4.5)
+
+set(SRC ${CMAKE_SOURCE_DIR}/SendMIDI/Source)
 
 juce_add_console_app(sendmidi
     PRODUCT_NAME "sendmidi")
@@ -9,12 +9,12 @@ juce_generate_juce_header(sendmidi)
 
 target_sources(sendmidi
     PRIVATE
-        Source/ApplicationCommand.cpp
-        Source/ApplicationState.cpp
-        Source/Main.cpp
-        Source/MpeProfileNegotation.cpp
-        Source/MpeTestScenario.cpp
-        Source/TerminalColor.cpp)
+        ${SRC}/ApplicationCommand.cpp
+        ${SRC}/ApplicationState.cpp
+        ${SRC}/Main.cpp
+        ${SRC}/MpeProfileNegotation.cpp
+        ${SRC}/MpeTestScenario.cpp
+        ${SRC}/TerminalColor.cpp)
 
 target_compile_definitions(sendmidi
     PRIVATE

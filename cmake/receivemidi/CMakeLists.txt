@@ -1,8 +1,6 @@
-cmake_minimum_required(VERSION 3.15)
-
 project(RECEIVEMIDI VERSION 1.6.3)
 
-set(CMAKE_RUNTIME_OUTPUT_DIRECTORY ${CMAKE_BINARY_DIR})
+set(SRC ${CMAKE_SOURCE_DIR}/ReceiveMIDI/Source)
 
 juce_add_console_app(receivemidi
     PRODUCT_NAME "receivemidi")
@@ -11,14 +9,14 @@ juce_generate_juce_header(receivemidi)
 
 target_sources(receivemidi
     PRIVATE
-        Source/ApplicationCommand.cpp
-        Source/ApplicationState.cpp
-        Source/Main.cpp
-        Source/MpeProfileNegotation.cpp
-        Source/ScriptMidiMessageClass.cpp
-        Source/ScriptOscClass.cpp
-        Source/ScriptUtilClass.cpp
-        Source/TerminalColor.cpp)
+        ${SRC}/ApplicationCommand.cpp
+        ${SRC}/ApplicationState.cpp
+        ${SRC}/Main.cpp
+        ${SRC}/MpeProfileNegotation.cpp
+        ${SRC}/ScriptMidiMessageClass.cpp
+        ${SRC}/ScriptOscClass.cpp
+        ${SRC}/ScriptUtilClass.cpp
+        ${SRC}/TerminalColor.cpp)
 
 target_compile_definitions(receivemidi
     PRIVATE
