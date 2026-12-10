@@ -4,9 +4,11 @@ Simplified cmake builds of Geert Bevin's [SendMIDI](https://github.com/gbevin/Se
 
 This project has three submodules:
 
-1. [JUCE](https://github.com/juce-framework/JUCE)
-2. [SendMIDI](https://github.com/gbevin/SendMIDI)
-3. [ReceiveMIDI](https://github.com/gbevin/ReceiveMIDI)
+1. [JUCE](https://github.com/juce-framework/JUCE) 9.0.6
+
+2. [SendMIDI](https://github.com/gbevin/SendMIDI) 1.4.5
+
+3. [ReceiveMIDI](https://github.com/gbevin/ReceiveMIDI) 1.6.3
 
 
 (2) and (3) depend on (1) and only have a projucer-based buildsystem, which is not so nice if you are building on a raspberrypi via an ssh connection.
