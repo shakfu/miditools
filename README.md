@@ -13,6 +13,8 @@ This project has three submodules:
 
 Given that JUCE has added a cmake based build capability, all this project does is add a `CMakeLists.txt` file to each of (2) and (3) and then builds them with cmake.
 
+(2) and (3) vendor a patched JUCE. `make` applies the same patches to (1) before configuring; see `SendMIDI/Patches/README.md`. This leaves (1) with local modifications.
+
 A Makefile frontend is provided to keep things as simple as possible.
 
 ## Usage
